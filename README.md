@@ -100,6 +100,10 @@ Os relatórios ficam em **Relatórios**, no menu lateral.
 
 ## Pendências
 
-- Biomas, relevo, vegetação e uso da terra: há extração e recorte, falta calcular por município.
-- Confirmar a temperatura máxima com os dados reais.
-- Comparação entre anos e alertas.
+- Expansão geográfica: ampliar a cobertura de dados dos atuais 79 municípios de Mato Grosso do Sul para os municípios dos demais estados brasileiros.
+- Integração nacional de dados: adaptar os pipelines de extração, transformação e validação para trabalhar com dados agrícolas, meteorológicos, geográficos e territoriais de todo o Brasil.
+- Escalabilidade da arquitetura: preparar os processos de Engenharia de Dados para suportar o aumento do volume de informações e a inclusão de novas regiões.
+- Ampliação dos indicadores: incorporar novos produtos agrícolas, informações territoriais e indicadores que permitam análises em escala nacional.
+- Comparação regional: possibilitar comparações entre municípios, estados, regiões e diferentes períodos.
+- Monitoramento e alertas: desenvolver indicadores de acompanhamento e alertas para identificar variações relevantes na produção e nas condições climáticas.
+- Evolução dos dashboards: ampliar os filtros, mapas e relatórios para permitir análises em diferentes escalas geográficas.
