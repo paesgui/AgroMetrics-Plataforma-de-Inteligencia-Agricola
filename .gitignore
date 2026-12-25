@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Ambiente e configurações
+.env
+.streamlit/secrets.toml
+
+# VS Code
+.vscode/
+
+# Cache
+.cache/
+.pytest_cache/
+
+# Dados brutos e processados
+dados_ibge/bronze/
+dados_ibge/silver/
+dados_ibge/gold/
+dados_inmet/bronze/
+dados_inmet/silver/
+dados_inmet/gold/
+
+# Logs
+*.log
+
+# Sistema
+Thumbs.db
+.DS_Store

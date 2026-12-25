@@ -1,0 +1,11 @@
+pandas
+numpy
+requests
+pyarrow
+duckdb
+geopandas
+pyogrio
+streamlit>=1.40
+plotly>=5.24
+reportlab
+openpyxl
